@@ -1,0 +1,10 @@
+[package]
+name = "gamefi"
+version = "1.0.0"
+
+[addresses]
+gamefi = "0x0"
+
+[dependencies]
+Sui = { local = "/Users/smartdev/.cargo/git/checkouts/sui-e0a047c8ed89192d/6c229fe/crates/sui-framework/packages/sui-framework" }
+
